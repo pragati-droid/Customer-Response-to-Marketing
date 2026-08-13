@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1 Score,AUC-ROC
+Logistic Regression,0.8884,0.7179,0.4179,0.5283,0.8825
+Random Forest,0.8616,0.5342,0.5821,0.5571,0.8815
+Artificial Neural Network,0.875,0.5932,0.5224,0.5556,0.8502
+Deep Neural Network,0.8616,0.5424,0.4776,0.5079,0.8726
